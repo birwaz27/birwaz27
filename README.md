@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm birwaz27 👋
 
-<!--
-**birwaz27/birwaz27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm passionate about technology and building useful projects.
 
-Here are some ideas to get you started:
+## 🌱 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Interested in software development
+- 🚀 Always learning and improving
+- 🤝 Open to collaboration
+
+## 🛠️ Skills
+
+- Git & GitHub
+- Programming
+- Problem-solving
+
+## 📌 Projects
+
+- Add your favorite projects here
+
+## 📫 Connect
+
+- GitHub: [@birwaz27](https://github.com/birwaz27)
