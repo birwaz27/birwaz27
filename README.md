@@ -11,7 +11,7 @@ I'm passionate about technology and building useful projects.
 ## 🛠️ Skills
 
 - Git & GitHub
-- Programming
+- C Programming
 - Problem-solving
 
 ## 📌 Projects
