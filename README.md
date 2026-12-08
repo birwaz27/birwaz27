@@ -1,23 +1,38 @@
-# Hi, I'm birwaz27 👋
+# 👋 Hi, I'm Prajwal Kumar
 
-I'm passionate about technology and building useful projects.
+### 💻 Frontend Developer | Web Developer
 
-## 🌱 About Me
+- 🌱 Currently learning Web Development
+- 💡 Interested in HTML, CSS, JavaScript
+- 🚀 Building projects and improving my coding skills
+- 📫 Connect with me on GitHub!
 
-- 💻 Interested in software development
-- 🚀 Always learning and improving
-- 🤝 Open to collaboration
+---
 
-## 🛠️ Skills
+### 🛠️ Languages and Tools
 
-- Git & GitHub
-- C Programming
-- Problem-solving
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,bootstrap,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,git,github,vscode)" /> \</p>
 
-## 📌 Projects
+---
 
-- Add your favorite projects here
+### 📊 GitHub Stats
 
-## 📫 Connect
+\<p>   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight)" /> \</p>
 
-- GitHub: [@birwaz27](https://github.com/birwaz27)
+\<p>   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME\&theme=tokyonight)" /> \</p>
+
+---
+
+### 📈 Most Used Languages
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight)" />
+
+---
+
+### 🤝 Connect With Me
+
+
+
+---
+
+⭐️ From [birwaz27](https://github.com/birwaz27)
